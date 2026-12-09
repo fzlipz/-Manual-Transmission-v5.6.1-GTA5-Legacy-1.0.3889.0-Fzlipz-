@@ -1,0 +1,41 @@
+CONFIGURAÇÃO DO VOLANTE — GTA V LEGACY
+
+Manual Transmission v5.6.1 — GTA V Legacy 1.0.3889.0
+
+Se o volante não girar corretamente no GTA V Legacy, siga os passos abaixo para corrigir o problema.
+
+**1. ABRA O MENU DO MOD**
+
+Abra o menu do Manual Transmission pressionando a tecla `[` (colchete esquerdo). Também é possível utilizar o código `mtmenu` no console do jogo.
+
+No menu principal, selecione **Controls**.
+
+**2. ACESSE ASSIST. DIREÇÃO**
+
+Dentro do menu Controls, selecione **Assist. direcao**.
+
+**3. LOCALIZE MODO DIREÇÃO**
+
+Dentro de Assist. direcao, localize a opção **Modo direcao**.
+
+Observe que ela estará configurada como **Enhanced**.
+
+**4. ALTERE PARA DEFAULT**
+
+Altere a opção **Modo direcao** de `Enhanced` para `Default`.
+
+**5. CONFIRME A CONFIGURAÇÃO**
+
+Certifique-se de que a opção esteja exibindo `Default`.
+
+Pronto! O volante deverá funcionar corretamente, incluindo a rotação da direção no GTA V Legacy.
+
+**OBSERVAÇÃO**
+
+Esta configuração foi testada e confirmada no GTA V Legacy 1.0.3889.0. O modo `Enhanced` pode impedir o funcionamento correto da rotação do volante nessa versão. O modo `Default` restaura o comportamento necessário.
+
+**CRÉDITOS**
+
+- Mod original: ikt32
+- Rework e compatibilidade GTA V Legacy: DeViX
+- Tradução PT-BR: Fzlipz
