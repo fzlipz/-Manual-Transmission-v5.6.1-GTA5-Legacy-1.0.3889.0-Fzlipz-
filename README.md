@@ -141,7 +141,7 @@ The localization process follows these principles:
 
 ### In-Game Controls
 
-- **Open Configuration Menu:** Press `[` (default key) or use the cheat code `mtmenu`.
+- **Open Configuration Menu:** Press `[` (default key).
 - **Change Transmission Mode:** Press `]` to cycle between the available transmission modes.
 - **Disable the Mod:** Press `\` to disable the mod in-game.
 
