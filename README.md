@@ -139,9 +139,13 @@ The localization process follows these principles:
 4. Make sure the files are placed next to `GTA5.exe`.
 5. Launch the game.
 
-### Configuration Menu
+### In-Game Controls
 
-- Press `[` (default key) to open the configuration menu.
+- **Open Configuration Menu:** Press `[` (default key) or use the cheat code `mtmenu`.
+- **Change Transmission Mode:** Press `]` to cycle between the available transmission modes.
+- **Disable the Mod:** Press `\` to disable the mod in-game.
+
+
 - Alternatively, use the in-game cheat code `mtmenu`.
 
 ### Steering Wheel Configuration
